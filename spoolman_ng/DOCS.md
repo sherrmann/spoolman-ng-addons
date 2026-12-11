@@ -59,6 +59,12 @@ variables):
 | `db_name` | Database name |
 | `db_username` / `db_password` | Database credentials |
 | `api_token` | Optional bearer token; when set, API requests must send `Authorization: Bearer <token>` |
+| `cors_origin` | Optional comma-separated browser origins allowed to connect to Spoolman (`SPOOLMAN_CORS_ORIGIN`) |
+
+For live updates in Fluidd, open the add-on’s **Configuration** tab and enter the origin
+you use to open Fluidd in your browser. Include the scheme and any non-default port.
+If you open Fluidd at two addresses, enter both, for example
+`http://printer.local,http://192.168.1.20:8080`. Save the configuration and restart the add-on.
 
 Full server documentation (all environment variables, backups, monitoring, NFC, label printing)
 lives in the [Spoolman NG repository](https://github.com/sherrmann/Spoolman-NG/tree/master/docs).
