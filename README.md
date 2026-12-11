@@ -14,7 +14,7 @@ Supervisor add-on, no separate Docker host needed.
 2. Install **Spoolman NG** from the store and start it.
 3. Open the web UI on port `8000` of your Home Assistant host.
 
-Configuration options (external databases, API token) and details are in the add-on's
+Configuration options (external databases, API token, allowed browser origins) are in the add-on's
 **Documentation** tab — or in [`spoolman_ng/DOCS.md`](spoolman_ng/DOCS.md).
 
 ## Add-ons

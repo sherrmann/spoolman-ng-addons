@@ -24,6 +24,7 @@ if [ -f "${OPTIONS}" ]; then
     v=$(opt db_username); [ -n "${v}" ] && export SPOOLMAN_DB_USERNAME="${v}"
     v=$(opt db_password); [ -n "${v}" ] && export SPOOLMAN_DB_PASSWORD="${v}"
     v=$(opt api_token); [ -n "${v}" ] && export SPOOLMAN_API_TOKEN="${v}"
+    v=$(opt cors_origin); [ -n "${v}" ] && export SPOOLMAN_CORS_ORIGIN="${v}"
 fi
 
 # Persist Spoolman's data (and the default SQLite database) in the add-on's /data volume, owned by

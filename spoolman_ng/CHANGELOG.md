@@ -1,7 +1,11 @@
 # Changelog
 
-The add-on version mirrors [Spoolman NG releases](https://github.com/sherrmann/Spoolman-NG/releases);
-each entry links the matching server release notes (upstream tags are `v`-prefixed).
+The add-on follows [Spoolman NG releases](https://github.com/sherrmann/Spoolman-NG/releases).
+A fourth version number identifies packaging updates for the same server release.
+
+## 2026.9.2.1
+
+- Set `cors_origin` in the add-on configuration to allow live spool updates in Fluidd.
 
 ## 2026.9.2
 
