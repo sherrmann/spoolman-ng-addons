@@ -3,6 +3,10 @@
 The add-on version follows [Spoolman NG releases](https://github.com/sherrmann/Spoolman-NG/releases),
 with an optional fourth component for packaging-only updates. Server release tags are `v`-prefixed.
 
+## 2026.12.1
+
+- Server changes: <https://github.com/sherrmann/Spoolman-NG/releases/tag/v2026.12.1>
+
 ## 2026.12.0
 
 - Server changes: <https://github.com/sherrmann/Spoolman-NG/releases/tag/v2026.12.0>
